@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Raipur Readers Club - A monthly book discussion and creative activity community in Raipur. Est. December 2024. Join our cafe meetups and new Non-Fiction Book Club.">
+  <meta name="keywords"
+    content="Raipur Readers Club, Book Club Raipur, Raipur Meetups, Cafe Meraki Raipur, Prānaa Raipur, Non-Fiction Book Club Raipur, Yellowface discussion, Anxious People Backman">
+  <meta name="author" content="Raipur Readers Club">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://raipurreadersclub.netlify.app/">
+  <meta property="og:title" content="Raipur Readers Club | Book Discussions &amp; Creative Activities">
+  <meta property="og:description"
+    content="Monthly cafe meetups to discuss Books of the Month and participate in themed workshops (painting, crafting, wellness). Join our warm Raipur literary community.">
+  <meta property="og:image" content="assets/hero.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://raipurreadersclub.netlify.app/">
+  <meta property="twitter:title" content="Raipur Readers Club | Book Discussions &amp; Creative Activities">
+  <meta property="twitter:description"
+    content="Monthly cafe meetups to discuss Books of the Month and participate in themed workshops. Join our warm Raipur literary community.">
+  <meta property="twitter:image" content="assets/hero.jpg">
+
+  <title>Raipur Readers Club | Books, Discussions &amp; Creative Activities</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+
+<body class="light-theme">
+
+  <!-- Custom Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo-area" aria-label="Raipur Readers Club Home">
+        <div class="logo-wrapper">
+          <img src="assets/logo.svg" alt="Raipur Readers Club Logo" class="site-logo">
+        </div>
+        <span class="brand-name">Raipur <span class="highlight">Readers</span> Club</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#non-fiction" class="nav-link">Curious Minds</a></li>
+          <li><a href="#author-event" class="nav-link">Author Spotlight</a></li>
+          <li><a href="#meetup" class="nav-link">Next Meetup</a></li>
+          <li><a href="#chapters" class="nav-link">Timeline</a></li>
+          <li><a href="#faqs" class="nav-link">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="https://chat.whatsapp.com/HwhTxvAoqvKESG5LwIxMjF" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary join-btn">
+          <span>Join Community</span>
+          <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" aria-label="Open Mobile Navigation" aria-expanded="false"
+          aria-controls="mobile-nav">
+          <span class="bar bar-1"></span>
+          <span class="bar bar-2"></span>
+          <span class="bar bar-3"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+    <nav class="mobile-nav-menu">
+      <ul>
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+        <li><a href="#how-it-works" class="mobile-nav-link">How It Works</a></li>
+        <li><a href="#non-fiction" class="mobile-nav-link">Curious Minds</a></li>
+        <li><a href="#author-event" class="mobile-nav-link">Author Spotlight</a></li>
+        <li><a href="#meetup" class="mobile-nav-link">Next Meetup</a></li>
+        <li><a href="#chapters" class="mobile-nav-link">Timeline</a></li>
+        <li><a href="#gallery" class="mobile-nav-link">Memories</a></li>
+        <li><a href="#faqs" class="mobile-nav-link">FAQs</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="https://chat.whatsapp.com/HwhTxvAoqvKESG5LwIxMjF" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary w-full">Join WhatsApp Community</a>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/raipurreadersclub/" target="_blank" rel="noopener noreferrer"
+            aria-label="Follow us on Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-content scroll-reveal">
+        <span class="badge">📚 Raipur's Creative Book Club</span>
+        <h1 class="hero-title">Where stories meet conversations <br><span class="accent-text">&amp; creativity.</span>
+        </h1>
+        <p class="hero-subtitle">Raipur Readers Club (established in December 2024) is a warm community that goes beyond
+          the book. Once a month, we gather to discuss a Book of the Month, share honest conversations, and enjoy
+          hands-on creative activities - from wellness workshops to painting and crafting bookmarks.</p>
+
+        <div class="hero-cta-group">
+          <a href="#meetup" class="btn btn-primary btn-large">
+            <span>Next Meetup Details</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+          <a href="https://chat.whatsapp.com/HwhTxvAoqvKESG5LwIxMjF" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary-white btn-large">
+            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span>Enter WhatsApp Community</span>
+          </a>
+        </div>
+
+        <!-- Quick Stats Grid -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number" data-target="2024">0</span>
+            <span class="stat-label">Est. December</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="300">0</span>
+            <span class="stat-label">Community Readers</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="1">0</span>
+            <span class="stat-label">Cozy Meetup / Month</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="100">0</span>
+            <span class="stat-label">Free to Join</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">WHO WE ARE</span>
+        <h2 class="section-title">Beyond the Pages: Books &amp; Bonding</h2>
+        <div class="title-divider"></div>
+        <p class="section-desc">We believe that some stories don't end when the last page turns - they provoke, linger,
+          and demand to be shared. We create a cozy literary sanctuary in Raipur for thoughtful dialogues and creative
+          expression.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-visual">
+          <img src="assets/gallery2.jpg"
+            alt="A lively community circle of Raipur Readers Club members discussing books inside a cozy cafe"
+            class="about-img shadow-lg">
+          <div class="floating-badge">
+            <span class="large-char">🎨</span>
+            <div>
+              <strong>Creative</strong>
+              <small>Monthly Activities</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <h3 class="about-subtitle">Why Raipur Readers Club?</h3>
+          <p>Traditional book clubs can sometimes feel restrictive or academic. Here, we bring energy, artistic
+            activities, and holistic wellness to our meetings. We collaborate with local health experts, beautiful
+            cafes, and local creators to make reading an immersive lifestyle experience.</p>
+
+          <ul class="pillars-list">
+            <li>
+              <div class="pillar-icon">💡</div>
+              <div class="pillar-body">
+                <h4>Thoughtful Discussions</h4>
+                <p>We deep-dive into the Book of the Month, discussing characters, themes, and personal interpretations
+                  in a supportive, cozy circle.</p>
+              </div>
+            </li>
+            <li>
+              <div class="pillar-icon">🎨</div>
+              <div class="pillar-body">
+                <h4>Hands-On Creative Activities</h4>
+                <p>We host activities that connect to our reads - like painting, writing alternative endings, drafting
+                  open letters to characters, or crafting custom bookmarks.</p>
+              </div>
+            </li>
+            <li>
+              <div class="pillar-icon">🌿</div>
+              <div class="pillar-body">
+                <h4>Holistic Partnerships</h4>
+                <p>From wellness centers to trendy cafes, we meet at unique venues in Raipur (like Prānaa and Meraki
+                  &amp; Co.) to support community bonding.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="how-it-works scroll-reveal">
+    <div class="container">
+      <div class="section-header white-text">
+        <span class="section-tag">THE FLOW</span>
+        <h2 class="section-title text-white">How does our book club work?</h2>
+        <div class="title-divider gold"></div>
+        <p class="section-desc text-white-mute">Being a part of the circle is simple and fun. Here is how we build the
+          magic every month.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3 class="step-title">Read the BOTM</h3>
+          <p class="step-text">Grab a copy of our monthly book selection and read it at your own relaxed pace over the
+            month.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3 class="step-title">Gather at the Venue</h3>
+          <p class="step-text">Meet us at our announced monthly location (cozy cafes, community centers, or wellness
+            hubs in Raipur).</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3 class="step-title">Discuss &amp; Share</h3>
+          <p class="step-text">Engage in honest, meaningful conversations about the reading, sharing insights and how it
+            relates to our lives.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h3 class="step-title">Participate in Activities</h3>
+          <p class="step-text">Unlock your creativity! Join our themed events like Half &amp; Half Painting, crafting,
+            or writing character letters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION: Non-Fiction Book Club -->
+  <section id="non-fiction" class="non-fiction-section scroll-reveal">
+    <div class="container">
+      <div class="non-fiction-container card-gradient">
+        <div class="nf-badge">NEW INITIATIVE</div>
+        <h2 class="nf-title">The Non-Fiction Book Club</h2>
+        <p class="nf-subtitle">A dedicated space for curious minds, meaningful conversations, and stories rooted in
+          reality. Exploring memoirs, history, psychology, culture, and personal growth.</p>
+
+        <div class="nf-grid">
+          <div class="nf-plan-card">
+            <div class="nf-book-header">
+              <img src="assets/Mother Mary Comes to Me Cover.jpg"
+                alt="Mother Mary Comes to Me book cover by Arundhati Roy"
+                class="nf-book-cover">
+              <div class="nf-book-details">
+                <h3 class="nf-plan-title">First Read: Mother Mary Comes to Me</h3>
+                <span class="nf-author">by Arundhati Roy</span>
+                <div class="nf-challenge-badge">7-Day Reading Challenge</div>
+              </div>
+            </div>
+
+            <ul class="nf-plan-details">
+              <li><strong>Start Date:</strong> June 1st, 2026</li>
+              <li><strong>Reading Speed:</strong> 6 short chapters each day</li>
+              <li><strong>Daily Discussions:</strong> Every evening we gather to share interpretations and favorite
+                passages</li>
+              <li><strong>Format:</strong> Partly online, partly offline (hybrid) to let everyone participate</li>
+            </ul>
+          </div>
+
+          <div class="nf-info-card">
+            <h3 class="nf-info-title">Why Join the Non-Fiction Circle?</h3>
+            <p>If you love learning through real-life perspectives and discussing ideas that challenge and inspire us,
+              this club is designed for you. Meet like-minded community members and share daily reflections in an
+              engaging, bite-sized structure.</p>
+
+            <div class="nf-join-box">
+              <p class="join-info">Join the main community link below, and look for the dedicated <strong>"Non fiction
+                  book club"</strong> WhatsApp group inside!</p>
+              <a href="https://chat.whatsapp.com/HwhTxvAoqvKESG5LwIxMjF" target="_blank" rel="noopener noreferrer"
+                class="btn btn-gold w-full text-center">
+                <span>Join Non-Fiction WhatsApp Group</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Author Event Spotlight Section -->
+  <section id="author-event" class="author-event-section scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CELEBRATING ONE OF OUR OWN 🤍</span>
+        <h2 class="section-title">Our Homegrown Author: Akshat Lakhe</h2>
+        <div class="title-divider"></div>
+        <p class="section-desc">A moment of immense pride and joy for Raipur Readers Club—celebrating the debut novel of
+          our very own cherished community member, Akshat Lakhe.</p>
+      </div>
+
+      <div class="author-event-grid">
+        <!-- Event Details Column -->
+        <div class="author-event-details">
+          <span class="event-date-badge">✨ From Member to Published Creator</span>
+          <h3 class="author-event-subtitle">Celebrating 'The Last Conversation'</h3>
+          <p class="event-text-p">There is nothing more beautiful for a literary circle than watching a fellow bookworm
+            transform their love for storytelling into a physical book. Akshat has been a warm, active, and inspiring
+            presence in our monthly meetups. Seeing his debut novel, <em>The Last Conversation</em>, live and out in the
+            world means the absolute world to our entire community!</p>
+
+          <div class="event-highlights-list">
+            <div class="highlight-item-box">
+              <span class="highlight-item-icon">🌱</span>
+              <div class="highlight-item-text">
+                <h4>Beloved Club Member</h4>
+                <p>Akshat has shared deep reflections and thoughtful dialogue in our monthly cafe meetups. Seeing him
+                  share his own creation with the club was an incredibly inspiring experience.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item-box">
+              <span class="highlight-item-icon">🎙️</span>
+              <div class="highlight-item-text">
+                <h4>An Unforgettable Session (17th May)</h4>
+                <p>We gathered for our very first author session to discuss his novel. Akshat spoke beautifully about
+                  the story's emotions, and touched everyone's hearts by reading a special passage aloud.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item-box">
+              <span class="highlight-item-icon">✍️</span>
+              <div class="highlight-item-text">
+                <h4>Autographs &amp; Proud Celebrations</h4>
+                <p>The evening wrapped up with a heartwarming book-signing session where readers got their copies
+                  personally signed and inscribed by their fellow book club friend.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book Spotlight Card Column -->
+        <div class="author-book-spotlight">
+          <div class="book-mockup-container">
+            <div class="book-cover-image-wrap">
+              <img src="assets/The Last Conversation Cover.jpg" alt="The Last Conversation book cover by Akshat Lakhe"
+                class="book-cover-image-mockup">
+            </div>
+
+            <div class="book-purchase-card">
+              <h4>Support a Local Creator</h4>
+              <p>Dive into the emotional depth of Akshat Lakhe's beautiful debut novel. Let's show our proud book club
+                member some love by getting our own copy!</p>
+              <a href="https://www.amazon.com/Last-Conversation-Akshat-Lakhe/dp/9374068877" target="_blank"
+                rel="noopener noreferrer" class="btn btn-gold w-full text-center">
+                <span>Support &amp; Buy on Amazon</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2 2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Spotlight & Countdown (Next Meetup) -->
+  <section id="meetup" class="meetup-section scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">SPOTLIGHT</span>
+        <h2 class="section-title">Next Gathering &amp; Featured Readings</h2>
+        <div class="title-divider"></div>
+        <p class="section-desc">Keep track of our monthly book club dates. Check out our upcoming meetup details and
+          review our latest Books of the Month (BOTM).</p>
+      </div>
+
+      <!-- Meetup Board Grid -->
+      <div class="meetup-board-grid">
+        <!-- Next Meetup Card -->
+        <div class="meetup-primary-card card-gradient">
+          <div class="card-badge">NEXT GATHERING</div>
+          <h3 class="meetup-card-title">June Meetup: On Earth We're Briefly Gorgeous</h3>
+
+          <div class="meetup-meta-items">
+            <div class="meta-item">
+              <span class="meta-icon">📅</span>
+              <span class="meta-value">Sunday, June 14th, 2026</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon">⏰</span>
+              <span class="meta-value">Evening Session (TBA)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon">📍</span>
+              <span class="meta-value">Raipur Cafe/Venue (TBA)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon">✨</span>
+              <span class="meta-value">Book Discussion + Creative Activity</span>
+            </div>
+          </div>
+
+          <!-- Countdown -->
+          <div class="countdown-container">
+            <h4 class="countdown-label">COUNTDOWN TO GATHERING</h4>
+            <div class="countdown-timer" id="meetup-countdown" data-date="2026-06-14T17:00:00+05:30">
+              <div class="time-block">
+                <span class="time-num" id="days">--</span>
+                <span class="time-txt">Days</span>
+              </div>
+              <div class="time-block">
+                <span class="time-num" id="hours">--</span>
+                <span class="time-txt">Hours</span>
+              </div>
+              <div class="time-block">
+                <span class="time-num" id="minutes">--</span>
+                <span class="time-txt">Mins</span>
+              </div>
+              <div class="time-block">
+                <span class="time-num" id="seconds">--</span>
+                <span class="time-txt">Secs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-action-bar">
+            <a href="https://chat.whatsapp.com/HwhTxvAoqvKESG5LwIxMjF" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary w-full text-center">Join Main WhatsApp Community</a>
+          </div>
+        </div>
+
+        <!-- Book comparison dynamic grid -->
+        <div class="botm-showcase">
+          <!-- Next Book -->
+          <div class="botm-card upcoming-botm">
+            <div class="botm-header">
+              <span class="botm-badge">NEXT BOTM (JUNE 2026)</span>
+            </div>
+            <div class="botm-body">
+              <div class="book-spine-visual has-image">
+                <img src="assets/On Earth We're Briefly Gorgeous Cover.jpg"
+                  alt="On Earth We're Briefly Gorgeous book cover by Ocean Vuong">
+              </div>
+              <div class="book-details">
+                <h4 class="book-title">On Earth We're Briefly Gorgeous</h4>
+                <p class="book-author">by Ocean Vuong</p>
+                <blockquote class="book-quote">"In Vietnamese, the word for beloved is the same as the word for memory."
+                </blockquote>
+                <p class="book-summary">Written as a letter from a son to a mother who cannot read, the novel explores
+                  race, class, masculinity, and the powerful redemptive role of storytelling and memory.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Last Book -->
+          <div class="botm-card past-botm">
+            <div class="botm-header">
+              <span class="botm-badge past">LAST BOTM (MAY 2026)</span>
+            </div>
+            <div class="botm-body">
+              <div class="book-spine-visual has-image shadow-amber">
+                <img src="assets/Anxious People Cover.jpg" alt="Anxious People book cover by Fredrik Backman">
+              </div>
+              <div class="book-details">
+                <h4 class="book-title">Anxious People</h4>
+                <p class="book-author">by Fredrik Backman</p>
+                <blockquote class="book-quote">"We're looking for something to hold on to, something to fight for,
+                  something to look forward to."</blockquote>
+                <p class="book-summary">A poignant, hilarious story about a bank robber who locks up eight extremely
+                  anxious apartment viewers during an open house, revealing the shared weights of human vulnerability.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Past Chapters Section -->
+  <section id="chapters" class="chapters-section scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">HISTORY</span>
+        <h2 class="section-title">Timeline of Past Gatherings</h2>
+        <div class="title-divider"></div>
+        <p class="section-desc">Look back at the unique local spaces we've explored and the creative activities we've
+          hosted along our book journeys.</p>
+      </div>
+
+      <div class="timeline-container">
+        <!-- Event 1 (May) -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">May 17, 2026</div>
+          <div class="timeline-card">
+            <h3 class="chapter-num">May Meetup</h3>
+            <h4 class="chapter-location">Prānaa Wellness Center, Shankar Nagar</h4>
+            <p class="chapter-desc">Observed Mental Health Awareness Month in collaboration with Prānaa by Dr. Neeta
+              Kanwar. We hosted a thoughtful discussion on Fredrik Backman's <em>Anxious People</em>, alongside an
+              engaging interactive session on anxiety and emotional well-being with Dr. Amba Sethi.</p>
+            <span class="chapter-tag-mini">Backman Discussion + Wellness Circle</span>
+          </div>
+        </div>
+
+        <!-- Event 2 (April) -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">April 5, 2026</div>
+          <div class="timeline-card">
+            <h3 class="chapter-num">April Meetup</h3>
+            <h4 class="chapter-location">Raipur Literary Hub</h4>
+            <p class="chapter-desc">Dived deep into Rebecca F. Kuang's provocative novel <em>Yellowface</em>. We went
+              beyond standard discussions: members wrote their own alternative endings and participated in a
+              collaborative Half &amp; Half Painting Activity.</p>
+            <span class="chapter-tag-mini">Yellowface Discussion + Painting Activity</span>
+          </div>
+        </div>
+
+        <!-- Event 3 (March) -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">March 15, 2026</div>
+          <div class="timeline-card">
+            <h3 class="chapter-num">March Meetup</h3>
+            <h4 class="chapter-location">Meraki and Co. Cafe</h4>
+            <p class="chapter-desc">Dived into <em>Bhima’s Wife</em> and explored the narrative from a fresh angle.
+              Readers drafted open letters to characters of their choice-questioning, telling, or sharing thoughts. An
+              afternoon of books, reflections, and premium coffee.</p>
+            <span class="chapter-tag-mini">Bhima's Wife Discussion + Open Letters</span>
+          </div>
+        </div>
+
+        <!-- Event 4 (Feb) -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">February 8, 2026</div>
+          <div class="timeline-card">
+            <h3 class="chapter-num">February Meetup</h3>
+            <h4 class="chapter-location">1DM Cafe, Avanti Vihar</h4>
+            <p class="chapter-desc">A lively afternoon session discussing Stefan Zweig's masterpiece <em>Chess</em>. We
+              also hosted a cozy crafting workshop where members designed and painted their own custom bookmarks.</p>
+            <span class="chapter-tag-mini">Chess Discussion + Bookmark Crafting</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Moments Gallery Section -->
+  <section id="gallery" class="gallery-section scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">MEMORIES</span>
+        <h2 class="section-title">Cozy Moments &amp; Activities</h2>
+        <div class="title-divider"></div>
+        <p class="section-desc">Glimpses of deep discussions, artistic paint strokes, hand-crafted bookmarks, and
+          smiling faces in local cafes.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Image 1 -->
+        <div class="gallery-item" tabindex="0" role="button" aria-label="View large image: Our Reading Circle"
+          data-caption="Vibrant and warm gatherings at Raipur Readers Club—sharing books, insights, and laughter.">
+          <img src="assets/hero.jpg" alt="A proud group of Raipur Readers Club members sitting together at our meetup">
+          <div class="gallery-overlay">
+            <span class="zoom-icon">🔍</span>
+            <p class="overlay-caption">Our Reading Circle</p>
+          </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="gallery-item" tabindex="0" role="button" aria-label="View large image: Creative Workshops"
+          data-caption="Creative moments at our cafe gatherings—painting bookmarks, writing open letters to characters, and collaborating on activities.">
+          <img src="assets/gallery1.jpg"
+            alt="Members participating in hands-on bookmark-making and creative painting activities">
+          <div class="gallery-overlay">
+            <span class="zoom-icon">🔍</span>
+            <p class="overlay-caption">Creative Workshops</p>
+          </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="gallery-item" tabindex="0" role="button" aria-label="View large image: Stories &amp; Conversations"
+          data-caption="Lively group discussions dived deep into the monthly Book of the Month in cozy Raipur cafes.">
+          <img src="assets/gallery2.jpg"
+            alt="Book club members engaged in energetic, cozy discussions inside a local cafe">
+          <div class="gallery-overlay">
+            <span class="zoom-icon">🔍</span>
+            <p class="overlay-caption">Stories &amp; Conversations</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" aria-label="Close image gallery">&times;</button>
+    <div class="lightbox-content-container">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+
+  <!-- FAQs Accordion Section -->
+  <section id="faqs" class="faq-section scroll-reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">QUESTIONS</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="title-divider"></div>
+        <p class="section-desc">Got doubts? We have compiled responses to everything you might need to know about the
+          Raipur Readers Club.</p>
+      </div>
+
+      <div class="faq-wrapper">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-1">
+            <span>Is there a membership fee or pre-registration?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div id="faq-ans-1" class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              <p>No, Raipur Readers Club is completely free and open to all book lovers! There are zero registration
+                fees or mandatory charges. Just read the Book of the Month, check the meetup coordinates, and join us at
+                the venue.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-2">
+            <span>What are the 'themed activities' hosted at meetups?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div id="faq-ans-2" class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              <p>We believe stories should be experienced. Depending on the book of the month, we plan a custom hands-on
+                activity. For example, painting a canvas during 'Yellowface', drafting open letters to characters for
+                'Bhima’s Wife', well-being circles during 'Anxious People', or crafting bookmarks for 'Chess'. All
+                supplies are usually co-organized and provided at the meetup!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-3">
+            <span>How does the new Non-Fiction Book Club work?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div id="faq-ans-3" class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              <p>The Non-Fiction Book Club is our brand-new hybrid branch! It operates partly online and partly offline.
+                We host structured reading schedules (e.g. reading 6 short chapters a day over 7 days starting June 1st)
+                and meet every evening in the group to share reflections, favorite passages, and thoughts. You can find
+                this dedicated group under our main WhatsApp community!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-4">
+            <span>Do I have to finish the book to attend?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div id="faq-ans-4" class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              <p>Not necessarily! While finishing the book helps you participate fully in the discussion and themed
+                activities, you are very welcome to join even if you've only read a few chapters. Our discussions are
+                open, friendly, and accessible to everyone.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-5">
+            <span>Where do you usually meet?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div id="faq-ans-5" class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              <p>We meet once a month at unique, cozy venues around Raipur-including local design cafes like Meraki and
+                Co., 1DM Cafe in Avanti Vihar, or partner wellness centers like Prānaa in Shankar Nagar. Details are
+                shared on our Instagram page and WhatsApp community pinned chats ahead of time!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner Call to Action -->
+  <section class="banner-cta scroll-reveal">
+    <div class="banner-glow-1"></div>
+    <div class="banner-glow-2"></div>
+    <div class="container">
+      <div class="banner-inner">
+        <h2 class="banner-title">Join Raipur's Warmest Literary Circle</h2>
+        <p class="banner-desc">Ready for inspiring book discussions, interactive creative activities, and deep
+          conversations? Access our main WhatsApp community to join our fiction and non-fiction circles.</p>
+        <div class="banner-btns">
+          <a href="https://chat.whatsapp.com/HwhTxvAoqvKESG5LwIxMjF" target="_blank" rel="noopener noreferrer"
+            class="btn btn-gold btn-large">
+            <span>Join WhatsApp Community</span>
+          </a>
+          <a href="https://www.instagram.com/raipurreadersclub/" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary-white btn-large">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>Follow on Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Main Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <div class="footer-logo">
+            <img src="assets/logo.svg" alt="Raipur Readers Club Logo">
+            <span>Raipur Readers Club</span>
+          </div>
+          <p class="footer-pitch">Bringing bookworms together to share stories, creative workshops, and deep community
+            bonding under the pleasant skies of Raipur, Chhattisgarh.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/raipurreadersclub/" target="_blank" rel="noopener noreferrer"
+              aria-label="Raipur Readers Club Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://chat.whatsapp.com/HwhTxvAoqvKESG5LwIxMjF" target="_blank" rel="noopener noreferrer"
+              aria-label="Raipur Readers Club WhatsApp">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                </path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Our Club</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#non-fiction">Non-Fiction Club</a></li>
+            <li><a href="#meetup">Next Gathering</a></li>
+            <li><a href="#chapters">Past Timeline</a></li>
+            <li><a href="#gallery">Memories</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contacts-col">
+          <h4 class="footer-heading">Community Coordinates</h4>
+          <p class="contact-info-text">We gather once a month at announced local spaces and cafes across Raipur,
+            Chhattisgarh.</p>
+          <div class="coordinates">
+            <span class="coord-label">Locations:</span>
+            <span class="coord-val">Meraki &amp; Co., Prānaa, 1DM Cafe, and more</span>
+          </div>
+          <div class="coordinates">
+            <span class="coord-label">Frequency:</span>
+            <span class="coord-val">Monthly Gatherings + Daily Non-Fiction reading plans</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Raipur Readers Club. Crafted with love for bookworms in Raipur. All rights reserved.</p>
+        <p class="netlify-tag">Ready for deployment to <a href="https://www.netlify.com" target="_blank"
+            rel="noopener noreferrer">Netlify</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Link app.js -->
+  <script src="app.js"></script>
+</body>
+
+</html>
